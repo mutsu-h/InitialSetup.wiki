@@ -6,5 +6,4 @@ Welcome to the InitialSetup wiki!
 - フリーソフト
 - Windows設定
 - git設定
-
-# フリーソフト
+- Visual Studio Code拡張
