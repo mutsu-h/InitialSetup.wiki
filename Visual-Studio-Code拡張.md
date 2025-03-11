@@ -11,12 +11,12 @@ https://marketplace.visualstudio.com/items?itemName=PKief.material-icon-theme
 ### zenkaku
 https://marketplace.visualstudio.com/items?itemName=mosapride.zenkaku
 
-## C/C++
+# C/C++
 
 ### C/C++
 https://marketplace.visualstudio.com/items?itemName=ms-vscode.cpptools
 
-## C#
+# C#
 
 ### C#
 https://marketplace.visualstudio.com/items?itemName=ms-dotnettools.csharp 
