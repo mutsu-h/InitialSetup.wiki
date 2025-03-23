@@ -24,3 +24,18 @@ https://marketplace.visualstudio.com/items?itemName=ms-dotnettools.csharp
 # マークダウン
 ### Markdown All in One
 https://marketplace.visualstudio.com/items?itemName=yzhang.markdown-all-in-one
+
+### Markdown PDF
+https://marketplace.visualstudio.com/items?itemName=yzane.markdown-pdf
+
+### Markdown Navigation
+https://marketplace.visualstudio.com/items?itemName=AlanWalk.markdown-navigation
+
+### Markdown Preview Github Styling
+https://marketplace.visualstudio.com/items?itemName=bierner.markdown-preview-github-styles
+
+### Excel to Markdown table
+https://marketplace.visualstudio.com/items?itemName=csholmq.excel-to-markdown-table
+
+### markdownlint
+https://marketplace.visualstudio.com/items?itemName=DavidAnson.vscode-markdownlint
